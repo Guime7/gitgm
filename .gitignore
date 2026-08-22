@@ -1,0 +1,37 @@
+# GitGM - Ignore rules
+# Configs & Chaves sensíveis
+*.passphrase
+*.key
+*pass*.txt
+.env
+.gitgm/
+
+# Arquivos temporários e bundles locais
+*.bundle
+*.bundle.gpg
+*.tmp
+tmp/
+
+# Python & Pytest cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Diretórios de Testes Automatizados e Sandboxes
+tests/_*
+tests/tmp*/
+tests/sandbox/
+tests/.pytest_cache/
+_tmp_*
+test_workspace/
+test_workspace_2/
+test_remotes/
+test_cloud/
+test_sandbox/
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db

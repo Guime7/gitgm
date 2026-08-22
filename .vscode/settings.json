@@ -1,0 +1,6 @@
+{
+    "files.exclude": {
+        "**/bin": false,
+        "**/.pytest_cache": true
+    }
+}
