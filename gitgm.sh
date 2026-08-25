@@ -43,7 +43,7 @@ EOF
 }
 
 CMD="$1"
-shift || true
+[ $# -gt 0 ] && shift || true
 
 case "$CMD" in
     init)

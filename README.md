@@ -74,20 +74,30 @@ O **GitGM** elimina a necessidade de serviços em nuvem de terceiros (como GitHu
 
 ## 📦 Instalação e Configuração
 
-### 1. Adicionar o GitGM ao seu `PATH`
+### 1. Instalação Automática (Nível de Usuário - Sem privilégios de Admin)
 
-Para poder executar `gitgm` (ou `git gm`) de qualquer pasta no PowerShell, CMD ou Git Bash:
+Basta executar o instalador no seu terminal:
 
-1. Pressione `Win + R`, digite `sysdm.cpl` e pressione Enter.
-2. Vá na aba **Avançado** > **Variáveis de Ambiente**.
-3. Em **Variáveis do Usuário**, edite a variável `Path` e adicione o caminho da pasta do GitGM (ex: `C:\Users\guime\Develop\gitgm`).
-4. Abra um novo terminal.
+**No Windows (PowerShell):**
+```powershell
+.\install.ps1
+```
+*O instalador copia o GitGM para `%LOCALAPPDATA%\Programs\gitgm`, adiciona automaticamente ao `PATH` do usuário e registra o alias `git gm`.*
+
+**No Linux / macOS / Git Bash:**
+```bash
+./install.sh
+```
+
+---
 
 ### 2. Executar o Assistente de Configuração
 
-Execute o comando inicial:
+Se você não executou o setup durante o instalador, execute a qualquer momento:
 ```bash
 gitgm setup
+# ou
+git gm setup
 ```
 
 O assistente interativo guiará você com perguntas claras:
